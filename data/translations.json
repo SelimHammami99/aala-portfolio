@@ -1,0 +1,88 @@
+{
+  "en": {
+    "nav": {
+      "home": "Home",
+      "experience": "Experience",
+      "skills": "Skills",
+      "languages": "Languages",
+      "projects": "Projects",
+      "certifications": "Certifications"
+    },
+    "hero": {
+      "title": "Hello, I'm",
+      "subtitle": "Welcome to my portfolio"
+    },
+    "sections": {
+      "experience": "Work Experience",
+      "skills": "Skills",
+      "languages": "Languages",
+      "projects": "Projects",
+      "certifications": "Certifications"
+    },
+    "experience": {
+      "present": "Present",
+      "to": "to"
+    },
+    "skills": {
+      "technical": "Technical Skills",
+      "business": "Business Skills",
+      "soft": "Soft Skills"
+    },
+    "projects": {
+      "viewDemo": "View Demo",
+      "viewCode": "View Code",
+      "year": "Year"
+    },
+    "footer": {
+      "rights": "All rights reserved",
+      "backToTop": "Back to top"
+    },
+    "common": {
+      "loading": "Loading...",
+      "error": "An error occurred"
+    }
+  },
+  "fr": {
+    "nav": {
+      "home": "Accueil",
+      "experience": "Expérience",
+      "skills": "Compétences",
+      "languages": "Langues",
+      "projects": "Projets",
+      "certifications": "Certifications"
+    },
+    "hero": {
+      "title": "Bonjour, c'est",
+      "subtitle": "Bienvenue sur mon portfolio"
+    },
+    "sections": {
+      "experience": "Expérience Professionnelle",
+      "skills": "Compétences",
+      "languages": "Langues",
+      "projects": "Projets",
+      "certifications": "Certifications"
+    },
+    "experience": {
+      "present": "Présent",
+      "to": "à"
+    },
+    "skills": {
+      "technical": "Compétences Techniques",
+      "business": "Compétences Métier",
+      "soft": "Compétences Transversales"
+    },
+    "projects": {
+      "viewDemo": "Voir la Démo",
+      "viewCode": "Voir le Code",
+      "year": "Année"
+    },
+    "footer": {
+      "rights": "Tous droits réservés",
+      "backToTop": "Retour en haut"
+    },
+    "common": {
+      "loading": "Chargement...",
+      "error": "Une erreur s'est produite"
+    }
+  }
+}

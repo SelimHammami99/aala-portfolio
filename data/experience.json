@@ -1,0 +1,69 @@
+[
+  {
+    "id": 1,
+    "company": "Devoteam",
+    "position": {
+      "en": "End-of-study Internship",
+      "fr": "Stage de fin d'études"
+    },
+    "location": "Tunis, Tunisia",
+    "startDate": "2025-02",
+    "endDate": "2025-06",
+    "description": {
+      "en": [
+        "Designed an automated ETL pipeline",
+        "Developed predictive models",
+        "Implemented interactive Power BI dashboards",
+        "Created an AI Agent enabling natural language Q&A and real-time search regarding the hydraulic situation of dams"
+      ],
+      "fr": [
+        "Conception d'un pipeline ETL automatisé",
+        "Développement de modèles prédictifs",
+        "Mise en place de dashboards Power BI interactifs",
+        "Création d'un Agent IA permettant des Q&A en langage naturel et une recherche en temps réel concernant la situation hydraulique des barrages"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "company": "Immobilière ZETA",
+    "position": {
+      "en": "Data Analyst Internship",
+      "fr": "Stage Data Analyst"
+    },
+    "location": "Sousse, Tunisia",
+    "startDate": "2024-07",
+    "endDate": "2024-08",
+    "description": {
+      "en": [
+        "Created dynamic Power BI dashboards to analyze commercial performance",
+        "Automated reports → 30% gain in decision-making efficiency"
+      ],
+      "fr": [
+        "Création de dashboards Power BI dynamiques pour analyser les performances commerciales",
+        "Automatisation des rapports → gain de 30% en efficacité décisionnelle"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "company": "Banque UIB",
+    "position": {
+      "en": "End-of-study Internship",
+      "fr": "Stage de fin d'études"
+    },
+    "location": "Tunis, Tunisia",
+    "startDate": "2022-07",
+    "endDate": "2022-08",
+    "description": {
+      "en": [
+        "Executed a quantitative and qualitative analysis of banking performance",
+        "Implemented operational tasks: KYC updates, credit file management, and client orientation"
+      ],
+      "fr": [
+        "Réalisation d'une analyse quantitative et qualitative de la performance bancaire",
+        "Mise en œuvre des tâches opérationnelles: mise à jour KYC, gestion de dossiers de crédit et orientation client"
+      ]
+    }
+  }
+]

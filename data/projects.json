@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "name": "PFE Master — Dam Monitoring and Prediction",
+    "description": {
+      "en": "Designed an automated ETL pipeline (Python, SSIS) processing +100,000 lines of hydraulic data. Developed predictive models (XGBoost, Prophet, Random Forest) with 85% accuracy. Created interactive Power BI dashboards, improving reporting efficiency by 40%. Developed an AI chatbot (RAG) with LangChain, Gemini and Chainlit, enabling natural language Q&A and real-time search.",
+      "fr": "Conçu un pipeline ETL automatisé (Python, SSIS) traitant +100 000 lignes de données hydrauliques. Développé des modèles prédictifs (XGBoost, Prophet, Random Forest) avec 85% de précision. Créé des dashboards Power BI interactifs, améliorant de 40% l'efficacité du reporting. Développé un chatbot IA (RAG) avec LangChain, Gemini et Chainlit, permettant des Q&A en langage naturel et une recherche en temps réel."
+    },
+    "year": 2025,
+    "technologies": ["Python", "SSIS", "XGBoost", "Prophet", "Random Forest", "Power BI", "LangChain", "Gemini", "Chainlit"],
+    "demoUrl": "",
+    "githubUrl": "",
+    "image": "/projects/dam-monitoring.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Portfolio Optimization (ODDO BHF)",
+    "description": {
+      "en": "Developed a portfolio optimization model based on Markowitz theory and Sharpe Ratio to analyze return/risk couple. Integrated a reinforcement learning approach (Q-Learning) to simulate dynamic investment decisions adjusted to market conditions.",
+      "fr": "Développé un modèle d'optimisation de portefeuille basé sur la théorie de Markowitz et le Ratio de Sharpe pour analyser le couple rendement/risque. Intégré une approche d'apprentissage par renforcement (Q-Learning) pour simuler des décisions d'investissement dynamiques et ajustées aux conditions du marché."
+    },
+    "year": 2024,
+    "technologies": ["Python", "Machine Learning", "Q-Learning", "Markowitz Theory"],
+    "demoUrl": "",
+    "githubUrl": "",
+    "image": "/projects/portfolio-optimization.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Energy Transition Project",
+    "description": {
+      "en": "Implemented an ETL process and Machine Learning models to centralize and analyze energy data. Designed interactive dashboards and formulated strategic recommendations to support energy transition.",
+      "fr": "Mis en place d'un processus ETL et de modèles de Machine Learning pour centraliser et analyser les données énergétiques. Conçu des dashboards interactifs et formulé des recommandations stratégiques pour accompagner la transition énergétique."
+    },
+    "year": 2024,
+    "technologies": ["Python", "ETL", "Machine Learning", "Data Visualization"],
+    "demoUrl": "",
+    "githubUrl": "",
+    "image": "/projects/energy-transition.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Banking Performance Analysis (UIB)",
+    "description": {
+      "en": "Conducted a quantitative analysis (financial ratios) and qualitative analysis (KYC, compliance, customer service) of banking performance.",
+      "fr": "Réalisé une analyse quantitative (ratios financiers) et qualitative (KYC, conformité, service client) de la performance bancaire."
+    },
+    "year": 2023,
+    "technologies": ["Financial Analysis", "SQL", "Excel", "Data Analysis"],
+    "demoUrl": "",
+    "githubUrl": "",
+    "image": "/projects/banking-analysis.jpg"
+  }
+]

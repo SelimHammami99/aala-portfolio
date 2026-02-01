@@ -1,0 +1,48 @@
+{
+  "technical": [
+    "Python",
+    "R",
+    "SQL",
+    "NoSQL",
+    "DAX",
+    "Power BI",
+    "Tableau",
+    "Excel",
+    "ETL",
+    "Data Warehousing",
+    "Scikit-learn",
+    "XGBoost",
+    "Prophet",
+    "Random Forest",
+    "Scrum",
+    "Jira"
+  ],
+  "business": [
+    {
+      "en": "Financial Analysis",
+      "fr": "Analyse financière"
+    },
+    {
+      "en": "Risk Management",
+      "fr": "Gestion des risques"
+    }
+  ],
+  "soft": [
+    {
+      "en": "Problem Solving",
+      "fr": "Résolution de problèmes"
+    },
+    {
+      "en": "Analytical Thinking",
+      "fr": "Pensée analytique"
+    },
+    {
+      "en": "Teamwork",
+      "fr": "Travail d'équipe"
+    },
+    {
+      "en": "Time Management",
+      "fr": "Gestion du temps"
+    }
+  ]
+}
