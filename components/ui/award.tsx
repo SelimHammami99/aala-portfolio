@@ -244,25 +244,22 @@ export function Awards({
 
   if (variant === "badge") {
     return (
-      <div className={cn("", className)}>
+      <div className={cn("h-full", className)}>
         <div
           className={cn(
-            "w-full max-w-sm rounded-xl border bg-card text-card-foreground shadow-lg p-6 sm:p-8",
-            className
+            "h-full w-full rounded-xl border bg-card text-card-foreground shadow-lg p-6 sm:p-8 flex items-center gap-3"
           )}
         >
-          <div className="flex items-center gap-3">
-            <span className="text-4xl">{icon ?? ""}</span>
-            <div className={cn("border-l px-3")}>
-              <h1
-                className={cn("text-primary text-2xl font-bold tracking-tight")}
-              >
-                {title}
-              </h1>
-              <h2 className={cn("text-muted-foreground text-md font-light")}>
-                {subtitle}
-              </h2>
-            </div>
+          <span className="text-4xl shrink-0">{icon ?? ""}</span>
+          <div className={cn("border-l px-3 flex-1 min-w-0")}>
+            <h1
+              className={cn("text-primary text-2xl font-bold tracking-tight")}
+            >
+              {title}
+            </h1>
+            <h2 className={cn("text-muted-foreground text-md font-light line-clamp-2")}>
+              {subtitle}
+            </h2>
           </div>
         </div>
       </div>

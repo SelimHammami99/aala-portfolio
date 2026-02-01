@@ -1,6 +1,5 @@
 import * as React from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { MoreHorizontal } from "lucide-react";
 
 import { cn } from "@/lib/utils";
 import { Card } from "@/components/ui/card";
@@ -28,9 +27,9 @@ export const WorkflowBuilderCard = ({
     hidden: { opacity: 0, height: 0, marginTop: 0 },
     visible: {
       opacity: 1,
-      height: "auto",
+      height: "auto" as const,
       marginTop: "1rem",
-      transition: { duration: 0.3, ease: "easeInOut" },
+      transition: { duration: 0.3, ease: "easeInOut" as const },
     },
   };
 

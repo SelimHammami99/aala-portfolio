@@ -23,9 +23,9 @@ function formatDate(dateString: string, language: string): string {
 export default function Timeline_02() {
   const { t, language } = useI18n();
   return (
-    <section className="bg-background py-24">
+    <section className="bg-background py-12 sm:py-16">
       <div className="container">
-        <h1 className="text-foreground mb-16 text-center text-4xl font-bold tracking-tight sm:text-5xl">
+        <h1 className="text-foreground mb-8 text-center text-4xl font-bold tracking-tight sm:text-5xl">
           {t('sections.experience')}
         </h1>
 

@@ -8,11 +8,14 @@ export function Skills() {
   const { t, language } = useI18n();
 
   return (
-    <section id="skills" className="py-20 px-4 sm:px-6 lg:px-8">
+    <section
+      id="skills"
+      className="py-12 sm:py-16 flex items-center justify-center px-4 sm:px-6 lg:px-8"
+    >
       <div className="container mx-auto max-w-6xl">
-        <h2 className="text-3xl sm:text-4xl font-bold mb-12 text-center">
+        <h1 className="text-foreground mb-8 text-center text-4xl font-bold tracking-tight sm:text-5xl">
           {t('sections.skills')}
-        </h2>
+        </h1>
 
         <div className="grid md:grid-cols-3 gap-8">
           <OrderConfirmationCard

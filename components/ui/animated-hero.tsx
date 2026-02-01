@@ -27,7 +27,7 @@ function AnimatedHero() {
   return (
     <div className="w-full">
       <div className="container mx-auto">
-        <div className="flex gap-8 py-20 lg:py-40 items-center justify-center flex-col">
+        <div className="flex gap-8 py-12 lg:py-16 items-center justify-center flex-col">
           <div className="flex gap-4 flex-col">
             <h1 className="text-4xl md:text-7xl max-w-2xl tracking-tighter text-center font-regular">
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 tracking-tight">

@@ -12,17 +12,20 @@ export function Projects() {
   };
 
   return (
-    <section id="projects" className="py-20 px-4 sm:px-6 lg:px-8">
-      <div className="container mx-auto max-w-6xl">
-        <h2 className="text-3xl sm:text-4xl font-bold mb-12 text-center">
+    <section
+      id="projects"
+      className="py-12 sm:py-16 flex items-center justify-center px-4 sm:px-6 lg:px-8"
+    >
+      <div className="container mx-auto max-w-4xl">
+        <h1 className="text-foreground mb-8 text-center text-4xl font-bold tracking-tight sm:text-5xl">
           {t('sections.projects')}
-        </h2>
+        </h1>
 
         <div className="grid md:grid-cols-2 gap-8">
           {projectsData.map((project) => (
             <div
               key={project.id}
-
+              className="flex justify-center"
             >
               <WorkflowBuilderCard
                 imageUrl={cardData.imageUrl}
